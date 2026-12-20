@@ -88,6 +88,7 @@ flowchart LR
 
 - **LinkedIn:** [linkedin.com/in/sree-chitharthan-r-v-5a9470352](https://www.linkedin.com/in/sree-chitharthan-r-v-5a9470352)
 - **Email:** [sreechitharthan.rv@gmail.com](mailto:sreechitharthan.rv@gmail.com)
+- **Email:** [sreechitharthan.com](Chithu-18.github.io)
 
 ---
 
