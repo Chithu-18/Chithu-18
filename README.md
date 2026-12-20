@@ -2,7 +2,7 @@
 
 # Hi, I'm Sree Chitharthan (`Chithu-18`) 👋
 
-### Firewall & Network Security Engineer · Team Lead
+### Firewall & Network Security Engineer
 
 Designing resilient, Zero Trust enterprise infrastructure across **FortiGate**, **SonicWall**, **IPsec/SSL VPNs**, **Microsoft Entra ID**, **Qualys VMDR**, **EDR**, and **Proxmox VE**.
 
@@ -68,7 +68,7 @@ flowchart LR
 | **Identity & Access Management** | Microsoft Entra ID, Conditional Access, PIM & role separation, Break-Glass governance, Active Directory DS, FSSO, RD Gateway (CAP/RAP) |
 | **Vulnerability Management & EDR** | Qualys VMDR (Certified Specialist 2026), CVSS/EPSS/CISA KEV prioritization, SLA tracking, EDR deployment & incident triage |
 | **Infrastructure & Automation** | Windows Server 2022, GPO & Windows LAPS baselines, Proxmox VE virtualization, read-only PowerShell compliance auditing |
-| **Security Leadership** | Team Lead operations, change management, runbook engineering, executive security reporting, audit readiness |
+| **Security Operations** | Security operations, change management, runbook engineering, executive security reporting, audit readiness |
 
 ---
 
