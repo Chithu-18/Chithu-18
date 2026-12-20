@@ -72,18 +72,6 @@ flowchart LR
 
 ---
 
-## Credentials & Recognition
-
-| Category | Folder | Highlights |
-| :--- | :--- | :--- |
-| **Certificates** | [`credentials/certificates/`](credentials/certificates/) | Qualys Certified Specialist — VMDR (2026) & vendor credentials |
-| **Awards** | [`credentials/awards/`](credentials/awards/) | Performance, engineering, and security excellence awards |
-| **Appreciation Mails** | [`credentials/appreciation-mails/`](credentials/appreciation-mails/) | Redacted stakeholder & leadership appreciation highlights |
-
-> Browse the full index and upload guidelines in [`credentials/README.md`](credentials/README.md).
-
----
-
 ## Connect
 
 - **LinkedIn:** [linkedin.com/in/sree-chitharthan-r-v-5a9470352](https://www.linkedin.com/in/sree-chitharthan-r-v-5a9470352)
